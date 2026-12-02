@@ -20,6 +20,7 @@ This project is an **end-to-end healthcare analytics and disease prediction syst
 - 🌐 Streamlit Web Application  
 
 👉 It predicts diseases based on symptoms and provides actionable insights.
+🔗 **Live Demo:** [Click here to try the app](https://healthcare-disease-prediction-system-edubhn4npxgglqgrbtbtim.streamlit.app/)
 
 ---
 
